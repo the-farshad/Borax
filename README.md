@@ -42,8 +42,8 @@ add-ons. Upload the zip at https://addons.mozilla.org/developers/ and choose
 1. Run `./build.sh`
 2. At https://addons.mozilla.org/developers/, choose **Submit a New Add-on**, then
    **On this site**, and upload the zip
-3. Select **Firefox** as the platform. When asked about source code, answer **No**: the
-   add-on has no minified or generated code
+3. Select both **Firefox** (desktop, 140+) and **Firefox for Android** (142+) as platforms.
+   When asked about source code, answer **No**: the add-on has no minified or generated code
 4. Category: **Privacy & Security**. License: **GNU General Public License v3.0**, which
    matches `LICENSE`. A privacy policy isn't needed because the add-on collects no data
 
